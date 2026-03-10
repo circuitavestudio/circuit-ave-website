@@ -25,11 +25,22 @@
   }
 }
 
+@font-face {
+  font-family: "monospace-typewriter";
+  src: url("/fonts/MonospaceTypewriter.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 @layer utilities {
   .font-display {
     font-family: "postmodern-tectonics-analog", sans-serif;
   }
   .font-monoscript {
     font-family: "republica-minor", "Courier New", Courier, monospace;
+  }
+  .font-typewriter {
+    font-family: "monospace-typewriter", "Courier New", Courier, monospace;
   }
 }

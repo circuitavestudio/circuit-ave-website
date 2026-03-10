@@ -5,7 +5,7 @@ export default function Hero() {
       style={{ backgroundImage: 'url("/Asset/CAS MAP.png")' }}
     >
       {/* Dark overlay to subdue the hero image */}
-      <div className="absolute inset-0 bg-black/50" />
+      <div className="absolute inset-0 bg-black/15" />
     </section>
   );
 }
