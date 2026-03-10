@@ -8,6 +8,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "republica-minor";
+  src: url("/fonts/Republica-Minor.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 @layer base {
   html,
   body {
@@ -20,5 +28,8 @@
 @layer utilities {
   .font-display {
     font-family: "postmodern-tectonics-analog", sans-serif;
+  }
+  .font-monoscript {
+    font-family: "republica-minor", "Courier New", Courier, monospace;
   }
 }
