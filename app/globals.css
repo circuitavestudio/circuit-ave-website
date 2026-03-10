@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "postmodern-tectonics-analog";
+  src: url("/fonts/postmodern-tectonics-analog.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #000000;
+    color: #e5e5e5;
+    font-family: "Courier New", Courier, "Lucida Console", monospace;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "postmodern-tectonics-analog", sans-serif;
+  }
+}
