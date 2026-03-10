@@ -26,11 +26,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. The hero section fills most of the viewport with the CAS MAP glitch image as background and "CIRCUIT AVE" overlaid in the postmodern-tectonics-analog display font
   3. The entire page has a black background with neutral-100 text — no white or off-brand colors visible
   4. Nav links render as `#` placeholders (except PLAYER which links to the audio player URL)
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 01-01: Project scaffold — Next.js 15 + TypeScript + Tailwind CSS v4, font setup, global styles
-- [ ] 01-02: Nav bar component and hero section
+- [ ] 01-01-PLAN.md — Next.js 15 + TypeScript + Tailwind CSS v4 scaffold, font @font-face, global styles, static assets in public/
+- [ ] 01-02-PLAN.md — NavBar component (thin, fixed, six links) and Hero component (full-viewport CAS MAP background, CIRCUIT AVE title overlay)
 
 ### Phase 2: Content & Deploy
 **Goal**: The projects section is live below the hero and the site is publicly accessible on Vercel
